@@ -1,0 +1,97 @@
+"use client"
+
+import { useState, useEffect } from "react"
+import { motion } from "framer-motion"
+import { DualTimeline } from "@/components/dual-timeline"
+import { experiences } from "@/content/experience"
+
+// Tree images: 733×2146 (bg) and 592×1732 (doodle) — ~0.342 aspect ratio.
+// At TREE_WIDTH=336, bg renders at 336×984px (width:100% height:auto).
+const TREE_WIDTH = 336
+
+export default function WorkPage() {
+  const [doodleIn, setDoodleIn] = useState(false)
+  useEffect(() => {
+    const t = setTimeout(() => setDoodleIn(true), 500)
+    return () => clearTimeout(t)
+  }, [])
+
+  // 4-gradient vignette — each edge fades independently; corners compound.
+  const maskL = "linear-gradient(to right,  transparent 0%, black 11%)"
+  const maskR = "linear-gradient(to left,   transparent 0%, black 16%)"
+  const maskT = "linear-gradient(to bottom, transparent 0%, black 4%)"
+  const maskB = "linear-gradient(to top,    transparent 0%, black 38%)"
+  const treeMask = `${maskL}, ${maskR}, ${maskT}, ${maskB}`
+
+  return (
+    <div className="py-24 max-w-5xl mx-auto">
+      <h1
+        className="px-6 md:px-16 text-5xl md:text-7xl font-bold tracking-tight leading-none mb-20"
+        style={{ fontFamily: "var(--font-gochi-hand)" }}
+      >
+        Work &amp; Leadership Experience
+      </h1>
+
+      {/* Grid centered within the full max-w-5xl width (no lateral padding here)
+          so justify-center has real space to work with. */}
+      <div className="hidden md:flex justify-center">
+        <div
+          className="grid"
+          style={{ gridTemplateColumns: `${TREE_WIDTH}px 480px` }}
+        >
+        {/* ── Tree column ── */}
+        <div
+          className="relative pointer-events-none"
+          style={{
+            marginTop: -18,
+            maskImage: treeMask,
+            WebkitMaskImage: treeMask,
+            maskComposite: "intersect",
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            WebkitMaskComposite: "destination-in" as any,
+          }}
+        >
+          {/* bg image in normal flow — sets the column height */}
+          <img
+            src="/tree_bg.png"
+            alt=""
+            aria-hidden
+            style={{ display: "block", width: "100%", height: "auto" }}
+          />
+
+          {/* Doodle overlay */}
+          <motion.img
+            src="/tree_doodle.png"
+            alt=""
+            aria-hidden
+            initial={{ clipPath: "inset(0 0 100% 0)" }}
+            animate={{ clipPath: doodleIn ? "inset(0 0 0% 0)" : "inset(0 0 100% 0)" }}
+            transition={{ duration: 5.0, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              position: "absolute",
+              top: -14,
+              left: -4,
+              width: "100%",
+              height: "auto",
+              filter: "invert(1) brightness(3)",
+              mixBlendMode: "screen",
+              opacity: 0.8,
+            }}
+          />
+
+        </div>
+
+        {/* ── Timeline column ── */}
+        <div>
+          <DualTimeline entries={experiences} />
+        </div>
+        </div>
+      </div>
+
+      {/* Mobile fallback — no tree, just timeline */}
+      <div className="md:hidden px-6">
+        <DualTimeline entries={experiences} />
+      </div>
+    </div>
+  )
+}
