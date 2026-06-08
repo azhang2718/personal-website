@@ -64,8 +64,8 @@ export default function Home() {
           {/* Layer 2 — doodles: load-in left-to-right sweep (outer) × scroll fade (inner) */}
           <motion.div
             className="absolute inset-0 z-10"
-            initial={{ "--sweep": "-30%" } as React.CSSProperties}
-            animate={{ "--sweep": "100%" } as React.CSSProperties}
+            initial={{ "--sweep": "-30%" } as any}
+            animate={{ "--sweep": "100%" } as any}
             transition={{ duration: 2.4, ease: "easeOut", delay: 0.6 }}
             style={{
               WebkitMaskImage: "linear-gradient(to right, black var(--sweep), transparent calc(var(--sweep) + 30%))",
@@ -143,20 +143,24 @@ export default function Home() {
         style={{ opacity: tldrOpacity, y: tldrY }}
         className="min-h-screen flex flex-col justify-center px-8 md:px-16 pt-14 pb-24 bg-[var(--bg)]"
       >
-        <p className="font-sans text-xs tracking-widest uppercase opacity-30 mb-14">TL;DR</p>
-        <div>
-          {accomplishments.map(a => (
-            <div
-              key={a.id}
-              className="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-10 border-t border-[var(--hairline)] py-6"
-            >
-              <span className="font-sans text-sm opacity-30 w-6 flex-shrink-0">{a.id}</span>
-              <span className="font-sans text-sm uppercase opacity-40 w-28 flex-shrink-0">{a.category}</span>
-              <span className="font-sans text-xl md:text-2xl font-bold tracking-tight leading-tight flex-1">{a.title}</span>
-              <span className="font-sans text-xs opacity-40 max-w-[28ch] leading-relaxed">{a.detail}</span>
-            </div>
-          ))}
-          <div className="border-t border-[var(--hairline)]" />
+        <div className="max-w-4xl space-y-12 mx-auto text-center">
+          <p className="text-3xl md:text-4xl font-bold leading-snug opacity-40" style={{ fontFamily: "var(--font-gochi-hand)" }}>
+            aside from studying circuits and writing code at 2am, i also:
+          </p>
+          <div className="grid md:grid-cols-3 gap-8">
+            <p className="text-xl md:text-2xl font-bold leading-snug opacity-70">
+              researched at Rice&apos;s SIML lab, MD Anderson &amp; Texas Heart Institute
+            </p>
+            <p className="text-xl md:text-2xl font-bold leading-snug opacity-50">
+              led Rice&apos;s largest cultural org as CSA President
+            </p>
+            <p className="text-xl md:text-2xl font-bold leading-snug opacity-40">
+              directed outreach for Adaptive Skate Houston
+            </p>
+          </div>
+          <p className="text-3xl md:text-4xl font-bold leading-snug opacity-40" style={{ fontFamily: "var(--font-gochi-hand)" }}>
+            i build things because i love the intersection of hardware, software, and people.
+          </p>
         </div>
       </motion.section>
 

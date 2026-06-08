@@ -1,0 +1,25 @@
+﻿Thank you annabelle!
+
+
+The next core deliverable requested by options was an interactive dashboard to streamline participant data tracking to monitor workforce outcomes as well as generate consistent metrics for quarterly, semiannual, and annual reports. 
+
+
+To achieve this, we first analyzed key goals that the dashboard would need to accomplish. Most importantly, this dashboard needed to include key performance metrics such as employment status and days employed, similar to how the existing NCS tracker contains the information. Based off the existing NCS dashboard, we identified better ways to monitor participant retention in order to help with NCS milestone tracking as well as data reporting to stakeholders. Finally, we understand that tracking data is very time consuming, and so we tried to identify areas where we would automate such as in the benchmark reminders in order to save time for staff. 
+
+
+ 
+Based on these goals, we have developed a functional dashboard that we will show to you in the following slides. But to give an overview, we have a data table for tracking participant data, and based off this data, summary statistics and figures are automatically generated. Additionally, we generated automated milestone alerts of 90 day/ 180 day and 1 year job retention to ensure that options is able to actively monitor participants to provide support or incentives.
+
+
+Through this new dashboard, we have better defined participant performance indicators as well as enabled clearer reporting, allowing for NCS to better monitor their outcomes for the various programs they host.
+
+
+NEXT SLIDE
+
+
+The next slide just shows a small portion of the interactive dashboard’s participant tracker’s page.  Essentially here is where you would put in a person’s various ifnromatin like name, employment status, and when they were employed. Then, using this information, key performance indicators are automatically calculated such as the milestone alerts or summary statistics that we will show to you in the following slides. We’ve added a few sample participants on the dashboard currently to show its functionality, but obviously, when you receive the dashboard, inputting participant data would be the first step to implementing in practice.
+
+
+
+
+Now, I’ll pass it off to rachel to showcase some of the sample figures and summary statistics that are automatically generated based off the dashboard.

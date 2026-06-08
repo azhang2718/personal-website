@@ -1,0 +1,72 @@
+﻿VELCO - maintains high voltage transmission lines, but does not generate/distribute it
+
+
+Operational Technology (OT) systems monitor and control physical processes in real time, such as substations, breakers, transformers, and protection systems
+
+
+SCADA - Supervisory Control & Data Acquisition Systems
+* Can be thought of as an overarching software interface to control hardware 
+* Control systems to monitor large-scale processes
+* Direct communication (NO INTERNET)
+PLCs, RTUs, IEDs are all microprocessor-based field controllers used in SCADA
+* All used to automate industrial processes
+PLCs - Programmable Logic Controllers
+* Fast, localized automation for deterministic processes (CLOSE IN PROXIMITY TO EQUIPMENT)
+RTUs - Remote Terminal Units
+* Geographically dispersed, long distance communication (REMOTE MONITORING)
+IEDs - Intelligent Electronic Devices 
+* High speed protection/control for power systems (often in electrical substations?)
+
+
+MODBUS, DNP3, OPC - industrial communication protocols used to exchange data between field devices (PLCs, RTUs, etc) & SCADA
+DNP3 & MODBUS are byte-oriented protocols, can be done via TCP/IP or serial link
+Transmission Control Protocol (TCP) and Internet Protocol (IP)
+
+
+MODBUS - MODification BUS
+* Master (asks for data) vs slave (provides data)
+* Easy to setup, only need Modbus ID & address map
+* V communication intensive, must send data constantly
+* Can be simultaneous broadcast to all system devices
+DNP3 - Distributed Network Protocol
+* Similar to MODBUS, but much more functionality since it has diff data types & variations (e.g. it can do timestamps or do event-based transmissions, unlike MODBUS)
+* More suitable for wide-area transmission networks
+* More difficult to setup than MODBUS
+OPC - Open Platform Communications
+* At high level, OPC is to communicate between SCADA systems (rest of them are within SCADA, like from RTU/PLC to main system)
+* Doesn’t use addresses like other two, but tag based, (object oriented communication)
+* Easy to setup lots of tags quickly ?
+* Built-in security & data encryption
+* IT vs OT?
+It manages data/business apps
+OT - controls physical devices/industrial processes
+IT prioritizes confidentiality, OT prioritizes reliability, safety -> deterministic (predictable) performance since running 24/7
+
+
+
+
+
+
+Network is a system that allows devices to exchange data using physical media, protocols to define how data is formatted, received, and acknowledge, addressing to specific devices
+Network Layers:
+Physical - cables, fibers - issues like electrical noise, physical environment
+Data Link - switches, mac address
+Network - IP addressing, routing, how one packet is delivered from source to destination
+Transport - TCP, UDP
+Session - Maintains connections between sender & reciever 
+Presentation - Data Encryption
+Application - SCADA 
+
+
+TCP (transmission control protocol) vs UDP (user datagram protocol)
+* TCP good for accuracy (three way handshake), UDP good for speed (may lose packets, for gaming)
+Segmentation -> least-privilege communication 
+
+
+If you don’t know an answer:
+“I haven’t worked directly with that yet, but my understanding is… and I’d be excited to learn more.”
+
+
+Why VELCO?
+* Operational technology at a large scale, first-hand experience very helpful, esp in a world where energy is a pressing concern & increased cybersecurity challenges
+* Designing safe, deterministic, and functional infrastructure vital to improving people’s lives (ex most recently with storm)

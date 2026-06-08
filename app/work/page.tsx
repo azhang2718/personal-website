@@ -19,14 +19,14 @@ export default function WorkPage() {
   // 4-gradient vignette — each edge fades independently; corners compound.
   const maskL = "linear-gradient(to right,  transparent 0%, black 11%)"
   const maskR = "linear-gradient(to left,   transparent 0%, black 16%)"
-  const maskT = "linear-gradient(to bottom, transparent 0%, black 4%)"
-  const maskB = "linear-gradient(to top,    transparent 0%, black 38%)"
+  const maskT = "linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.05) 1.5%, rgba(0,0,0,0.25) 3%, rgba(0,0,0,0.7) 4.5%, black 6%)"
+  const maskB = "linear-gradient(to top,    transparent 0%, rgba(0,0,0,0.05) 5%,  rgba(0,0,0,0.25) 15%, rgba(0,0,0,0.7) 30%,  black 42%)"
   const treeMask = `${maskL}, ${maskR}, ${maskT}, ${maskB}`
 
   return (
     <div className="py-24 max-w-5xl mx-auto">
       <h1
-        className="px-6 md:px-16 text-5xl md:text-7xl font-bold tracking-tight leading-none mb-20"
+        className="text-5xl md:text-7xl font-bold tracking-tight leading-none mb-20 text-center"
         style={{ fontFamily: "var(--font-gochi-hand)" }}
       >
         Work &amp; Leadership Experience
@@ -82,7 +82,7 @@ export default function WorkPage() {
         </div>
 
         {/* ── Timeline column ── */}
-        <div>
+        <div style={{ paddingTop: 44 }}>
           <DualTimeline entries={experiences} />
         </div>
         </div>

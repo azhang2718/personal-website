@@ -8,25 +8,26 @@ import type { Experience } from "@/content/experience"
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 const PX_PER_MONTH  = 10
-const LOGO_SIZE     = 44
-const CARD_HEIGHT   = 62
-const ROW_SPACING   = CARD_HEIGHT + 18
+const LOGO_SIZE     = 54
+const CARD_HEIGHT   = 76
+const ROW_SPACING   = CARD_HEIGHT + 20
 const SPINE_LEFT    = 0           // px from container left edge to the spine
-const CARD_INSET    = 40          // px from spine to left edge of card text
+const CARD_INSET    = 48          // px from spine to left edge of card text
 const BAR_BASE_W    = 5
 const BAR_ACTIVE_W  = 11
 const SPINE_INSET   = 2           // gap from spine to nearest bar edge
-const WORK_COLOR    = "#A8763A"   // darker sand / tree-trunk
-const LEAD_COLOR    = "#4E7A3A"   // darker leaf green
+const WORK_COLOR    = "#5C3310"   // dark bark brown
+const LEAD_COLOR    = "#1E4A10"   // dark forest green
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
 function monthsBetween(a: Date, b: Date): number {
   return (b.getFullYear() - a.getFullYear()) * 12 + (b.getMonth() - a.getMonth())
 }
 function estimateExpandedExtra(e: Experience): number {
-  // Each bullet is text-xs leading-relaxed (~19.5px/line) and typically wraps
-  // to 2–3 lines in the 480px timeline column — use 65px/bullet to be safe.
-  return 8 + e.bullets.length * 65 + 12
+  // text-sm (14px) leading-relaxed in ~384px text width ≈ 55 chars/line.
+  // Longest bullets (~170 chars) wrap to ~3-4 lines ≈ 70px; avg ~58px per bullet.
+  // space-y-1.5 (6px) between items + mt-2 (8px) top gap + 10px bottom padding.
+  return 18 + e.bullets.length * 60
 }
 
 // ─── Bar geometry ─────────────────────────────────────────────────────────────
@@ -126,11 +127,11 @@ function Card({ entry, isExpanded, onEnter, onLeave }: {
       <div className="flex items-start gap-3">
         <LogoSlot logo={entry.logo} alt={entry.org} />
         <div className="flex-1 min-w-0">
-          <p className="font-mono text-[10px] tracking-widest uppercase opacity-40 leading-none mb-0.5">
+          <p className="font-mono text-[11px] tracking-widest uppercase opacity-40 leading-none mb-0.5">
             {entry.displayDate}
           </p>
-          <h3 className="text-sm font-bold tracking-tight leading-snug">{entry.role}</h3>
-          <p className="font-mono text-[10px] opacity-50 leading-snug mt-0.5">{entry.org}</p>
+          <h3 className="text-base font-bold tracking-tight leading-snug">{entry.role}</h3>
+          <p className="font-mono text-[11px] opacity-50 leading-snug mt-0.5">{entry.org}</p>
           <AnimatePresence initial={false}>
             {isExpanded && (
               <motion.div key="bullets"
@@ -141,7 +142,7 @@ function Card({ entry, isExpanded, onEnter, onLeave }: {
               >
                 <ul className="mt-2 space-y-1.5">
                   {entry.bullets.map((b, i) => (
-                    <li key={i} className="text-xs opacity-60 leading-relaxed border-l border-[var(--hairline)] pl-3">
+                    <li key={i} className="text-sm opacity-60 leading-relaxed border-l border-[var(--hairline)] pl-3">
                       {b}
                     </li>
                   ))}

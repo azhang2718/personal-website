@@ -1,0 +1,75 @@
+﻿3500 characters each 
+In your own words, explain your motivation for a career in medicine and indicate your goals relevant to the profession.
+
+
+Walking down the bright white hospital corridors, an overpowering antiseptic smell became stronger, as if warning me that I was walking to my doom. On my left, patients with IV drips and other medical devices attached passed by, heightening my fear. To my 5-year-old self, all I knew was that there was a bad thing in my body, and they were going to use magic to remove it.
+The “bad thing” was an overactive adenoid, and the magic was a tonsillectomy. But those are hard words to pronounce or even understand for most adults, much less a child.
+The surgical room terrifies me. I hope nobody else has to go through this.
+As I lay on the operating table, right before succumbing to anesthesia, I made a promise to myself to help others who also had to go through similar experiences. And many years later, after having undergone more surgeries, I still feel the same way.
+The hospital is an environment in which diseases are treated, allowing patients to live healthier lives with longer lifespans. So why is there such a strong perception that hospitals have tense atmospheres where people go only when they are desperate? Why do kids have the preconceived notion that hospitals are scary environments instead of comforting sanctuaries?
+Don't get me wrong. Hospitals already help patients in so many ways, from outlining steps to overcome diseases to assisting in the recovery process. But there are many areas to improve. Hospitals are known for their long waiting times to see doctors. They are known for their high cost (especially with privatized healthcare in America). Amidst all the negative aspects of hospitals and all of their controversies, fraud, and malpractice, at the heart of healthcare is compassion for patients and genuine efforts to help improve people’s lives. I want to pursue a career in healthcare to help bring out this fundamental quality that, in today’s world, many people are seemingly starting to forget.
+It’s natural for people to feel scared about the unknown, whether it be receiving a disease diagnosis impacting the rest of their lives or stepping into the surgical room. But caretakers and healthcare providers have the responsibility of ensuring this process is as stress-free as possible. I hope to become a physician who is able to foster a comforting environment for all patients who have to experience the process of disease. I want to be able to help them as much as possible, whether it be by innovating new methods of disease detection that enable more efficient and accurate diagnoses or disease prevention, so that they never have to consult a surgeon in the first place. So that in the future, children like me, who need to undergo surgical procedures, can walk onto the operating table happily and without fear.
+
+
+
+
+
+
+Describe any circumstances indicative of some hardship, such as, but not limited to, financial difficulties, personal or family illness, a medical condition, a death in the immediate family or educational disadvantage not mentioned in your personal statement; OR describe any key academic, personal, or financial barriers that COVID-19 may have posed on you or your immediate family.
+Growing up, in order to support the family, my mother would work higher-paying jobs in other cities. From 3rd grade to the beginning of 9th grade, she would work in Austin and Seattle, living away from Houston. These special circumstances transformed my childhood experiences and work ethic.
+At school, I would have to constantly have to dodge questions and corrections from my friends about my parents being divorced. At many school events for Mother’s Day, I would be stuck alone, having to explain my situation to the teacher. At home, dinnertime was quieter, with the silence only being disrupted by the occasional question about how school or some other event went. 
+Since my father worked in the healthcare industry, it was difficult for him to bear the responsibility of taking complete care of two children. After school, I would spend hours at the local library, immersed in books or completing homework until my father was off from work and able to pick me up. I learned to not ask for help on homework or to not complain after eating the same leftovers for almost a week. Being the older child, I learned to lessen some of his burdens by taking care of my brother, whether it be watching over him after school or giving him advice on going through puberty.
+Aside from vacations, the occasional weekend visit was the only time where I would physically see my mother (we would constantly call and FaceTime her). Sometimes, we would go months without seeing her in-person. Eventually, my parents realized the financial benefit of having a higher paying job could not outweigh the impact of a separated family. My mother landed a job opportunity back in Houston, and she now lives with us once again (but trust me, adjusting to living together after many years of being apart for so long was also a hardship). 
+Our family situation has improved significantly since then, but I still hold onto various responsibilities that I took on while my mother was not home. On days when my parents are running late from work in the medical center, I cook the meals and tidy the house. I tutor my brother on his homework and assignments. Now that I have a driver's license, I drive myself to school and my brother to his track practices and club activities during the weekends.
+My family circumstances were not exactly pleasant and certainly not a typical experience. Growing up without one parent means half of the attention or care that you normally get disappears. At times, it was emotionally draining not receiving hugs or comforting words from a parent in times of stress. It was difficult to shoulder the increased responsibilities, whether it be the little matters such as figuring out homework by myself or slightly larger matters such as learning to cook meals while my father was at work so my brother and I wouldn’t be hungry. Was it the right choice to seek financial stability and climb a little bit higher on the economic ladder of success at the expense of a separated family and lost time with loved ones? I have no right to judge, and honestly, I have no idea whether it was the right choice. Sometimes, I wonder what would have changed if my mother had never moved. But looking back, that large part of my childhood allowed me to mature quickly and significantly influenced my sense of responsibility and independence.
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+Describe how your degree in engineering will fit with a career in medicine? Describe how your degree will prepare you to create innovative medical technologies?
+Hidden behind the heart’s cycles of contraction and dilation is a complex electrical system that controls its constant beating. A small tissue in the right upper atrium of the heart generates an electrical stimulus, which then spreads down a web of Purkinje fibers that tell the heart muscles to contract and pump out blood, like an electrical cascade. However, when the scarring of the heart’s electrical pathways occurs, this electrical highway becomes jammed, preventing the signal from reaching all cells in a fast fashion. Electrical pathway blockage is the primary cause of cardiac arrhythmias and heart muscle disease. 
+
+
+At the Texas Heart Institute, I was first introduced to the complexity of the heart through a coworker, an electrical engineer. Showing me the electrocardiograph results of the hearts being researched, he continued to explain to me various other details about the heart’s electrical system and the various diseases that could arise from it. Speaking more with my co-workers and other interns, I discovered more about the potential of electrical and computer engineering in medicine. I was introduced to prototypes of medical devices—ex-vivo lung perfusion, leadless pacemakers, catheters, and even total artificial hearts—all of which were designed in part with the expertise of an electrical, computer, or biomedical engineer. Watching surgical procedures test the efficacy of these devices, I saw the potential of engineering to be able to transform disease treatment for patients. The mysteriousness of the heart and the novelty of the devices being used to treat its conditions draws me towards learning more.
+
+
+The human body and its various organs and systems are an extremely complex yet perfectly tuned machine. Each seemingly simple action, whether it be the beating of a heart or even walking, is made up of a complicated system or series of commands that start out with electrical and chemical signals via the neuron. However, it is not perfect. Issues are bound to occur, and as an engineer, I am naturally curious as to the reasoning behind what caused them to happen. I seek to understand organs in the human body, whether it be the brain or heart, and explore the mysteries behind their function and dysfunction while designing novel biomedical devices to help save patients' lives. An engineering degree will allow me to investigate the many mysteries of medicine to find answers while also having a positive impact on others.
+
+
+The beauty of an engineering degree is that it doesn’t just teach you knowledge of circuitry, physics, or mathematics. It also teaches you the mindset of how to approach problems and how to adapt to situations. This mindset is why engineers can pursue a variety of different careers after they graduate and why dual-degree programs like EnMed can exist. Problems are a part of any field or career. But when working with biomedical devices or treating diseases in the human body, these problems are often unexpected and can have devastating consequences if not solved in a quick amount of time. With an engineering background, I will be best prepared to face these challenges and overcome them, whatever they may be.
+
+
+
+
+
+
+Why are you interested in becoming a "physicianeer" and pursuing innovation in your career as a physician?
+Over the summer, while shadowing a radiologist at Baylor St. Luke’s, I noticed the massive backlog of magnetic resonance imaging (MRI) and computed tomography (CT) scans waiting to be diagnosed. Although Dr. Xi, the radiologist, was analyzing scan after scan at an inhuman pace, the list wasn’t shortening. Instead, I watched in horror as more and more urgent scans required to be looked at piled up. Listening to Dr. Xi complain about having to work overtime for the weekend, I learned that this was an issue for every hospital due to a lack of staff, technology, and resources.
+
+
+Later that week, while thinking about the issue, I came across a YouTube lecture on training artificial intelligence in medical imaging. Listening to the hour-long video, I learned of the capability of machine learning in streamlining and reducing errors in the imaging diagnostic process for patients. I was reminded of Dr. Xi’s situation and wondered why such transformative technology remained underutilized in the medical landscape.
+
+
+Machine learning for aiding medical diagnosis is just one of the various technological solutions scientists have designed to solve the plethora of clinical issues that plague hospitals today. However, very few cutting-edge biomedical innovations have been put into clinical practice or used in hospitals. In today’s world, there exist many innovations that could transform patient care but have yet to be applied to the field of medicine. What is the point of producing groundbreaking biomedical therapies and diagnoses in labs if they cannot be eventually utilized to help patients?
+
+
+While an engineering degree will enable me to continue developing novel medical devices for disease diagnosis and prevention, becoming a physician is also essential to understanding how these devices are implemented in hospitals and transforming medical device prototypes into tangible solutions for patients. My aspirations in biomedical engineering extend beyond simply producing medical devices. To actually have a beneficial impact on patient lives, they must be effectively implemented within hospitals. Only the perspective of both a physician and an engineer can allow for the application of novel biomedical devices into the healthcare industry. That’s why I wish to become a physcianeer (physician + engineer).
+
+
+The medical field isn’t quick to adapt. Long-term practices or commonly used surgical tools are resistant to change, even when there are better alternatives. However, change and innovation are fundamental to the growth of every industry. Especially in the era of technology, with artificial intelligence and machine learning spreading to more and more industries, medicine must adapt to meet the needs of a new generation, with more and more chronic diseases and health issues. The compassion a physician brings and the innovation of an engineer is required to be the change that the medical field needs.
+
+
+Being a physicianeer isn’t just about the knowledge I will be able to gain, whether it is an understanding of medical diseases or how to use surgical tools. It is about being able to adapt to the ever-changing field of medicine that is becoming increasingly technology-dependent. It is about using the unique intersection between the two to constantly strive to help others. But most importantly, it is a mindset of being able to see problems, clinical or not, and approach them through multiple perspectives—not just as a physician or engineer but also as a researcher, a student, and a patient.

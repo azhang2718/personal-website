@@ -1,0 +1,59 @@
+﻿What sparked your interest in National Grid?
+In 2021, winter storm caused major freeze over Texas -> ERCOT, which operates the power grid, was unprepared for this which caused widespread power outages for much of Texas including my house for many days. That event as well as the many other times that weather has caused power outages made me realize the importance of a reliable energy  infrastructure -> National Grid a very good example of this with the work that they in Massachusetts and New York. -> believe in their mission of delivering reliable energy to growing communities in a sustainable way. 
+What's a time you had an ambitious goal and what did you do?
+* Wanted to
+What makes you a good fit for this role?
+Many coding based projects so proficient in coding, in our lab, we work to automate experimental processes such as measuring data -> i have written many of those scripts -> most importantly i am adaptable -> can learn in new environments quickly,
+Describe one time you faced a challenge at work.
+This summer -> Research -> paper publish deadline coming up soon but we didnt have enough data to publish yet -> each experiment was 30 minutes long and we had 6 groups and needed sample size of 10. Also our yield sucked so actual experiment didnt mean itd suceed. We had 2 weeks till publishing, and this was in may (FINALS GRRR) -> decided to split experiments among team members ( each of us would come in once and do a set of experiments by ourselfs) -> found out we could parallelize part of the experiment to save 10 minutes in between experiments -> accepted we wouldn’t have enough time, so we went with smaller sample size of 8. In the end we managed to get the paper to the reviewers in time
+
+
+What are some of your strengths and weaknesses?
+- > strengths -> adaptable , know when to ask for help, love learning new things
+-> weakness -> i tend to place it safe, dont like risk (unwilling to put myself in uncertain situations) even though I recognize that often that is the best way to grow, ex. Networking events or trying out new restaurants -> but i feel like at least this year especially, through my leadership positions in CSA and consulting organization, Ive been socializing with people more and extending my boundaries.
+What do you know about National Grid?
+-> goal to transition from fossil fuels to clean energy transition -> leading the nation in this aspect of combatting climate change -> love to work on a project with a real social impact that benefits society
+What's your favourite project that the company has?
+Tell us about a time where you had to change your way of thinking
+* Dont like taking risks, keeping in my comfort zone -> came into college knowing which clubs i was gonna join (engineering only) and wanted nothing else -> meeting many new people and talking to them slowly changed my way of thinking -> realized that you can only grow in putting yourself outside your comfort zone -> joined many new clubs i never thought id join -> eg. consulting club, ice skating club, asian american cultural club
+What was a time you had to break the rules
+Why do you want to work at national grid?
+Winter storm story same as above
+Describe a time where you were having an issue with communication and how did you handle it.
+Group project elec machine learning class -> one group member not pulling enough weight (would ghost our messages during meetings and would make promises hed never keep) -> kinda demotivated other member too which is v bad since only 3 members and project v large -> i had to take steps to try to get them to continue putting in the work -> texting often/following up frequently to ensure they would act finish their part of work -> worked for one group member but other one completely just disappeared two days before deadline -> had to adapt -> recognize that problem was not going to js go away magically -> had to learn that part of project and do it myself -> v valuable tho because it showed that I could handle learning new things in a quick/pressured setting -> also ended up receiving good grade
+
+
+Why did you choose national grid?
+Describe the things listed on my resume.
+-what was a time where you took initiative? -what is a project you worked on, walk us through the process
+Neurotech lead -> v bad attendance because club board didnt plan events very well -> new members would show up to first meeting, but retaining them was v v tough -> in our second meeting we went down from like 20-30 to like 5-6 -> as lead, i knew that i would have to increase attendance so that our project could act get done and so we could help ppl learn -> talked to some of the members i knew who stopped coming to meetings and convinced them to give it another try -> made announcements each week talking about when next meeting would be, what we would try to get doen, and etc -> tried putting more posters around to get ppl -> eventually recovered our team to maybe 12? But anyways was enough and they were p dedicated to finishing project -> made lot fo progress in what we were trying to do for the semester
+
+
+What was a time when you had to think outside the box? What was a time when you failed?
+Failed -> neurotech 
+Can you tell us a little about yourself?
+What do you do when negotiations go south?
+-> 
+What's a project that you're particularly proud of?
+-> 3d robotic arm -> personal project with friend -> saw it while looking through social media and thought it looked cool -> talked with friend and decided it be really funt otry -> took MANY attempts and many new learning outcomes -> had to learn inverse kinematics to determine where arm would move to, computer vision so robotic arm could detect what it wants to move ->  power control to dsitribut enough current to servos, pid control systems, js a lot fo small things very cool
+Why should we choose you for the internship program?
+What is your favourite subject? Why do you want to work here?
+Fav subject -> physics -> always a explanation, all phenomena can be explain, i think its very cool to know that many of the modern day things we see can all be understood using science and laws
+What projects have you worked on? What was a time where you showed initiative?
+Robotic arm, ai machine learning proj to detect emotion 
+Can you talk about a time where safety was the main concern?
+Robotics team competition -> needed to drive an hour away but our driver (me) to the place had pulled an all nighter -> recognized that would prob be a very bad idea for me to drive -> got a friend to take us -> recognize when it is appropriate to take risk vs whent to ask for help.
+Name a time you solved a problem before it happened.
+-> 
+What kinds of interests do you have? Where do you see yourself working after graduation? What is your 10 year plan? Why did you apply for this position?
+-> power generation and renewable energy -> power consumption one of the best problems in the world, esp with ai power usage increasing rapidly each year -> current infrastructure wont be able to compete with demand -> hope to work either in renewable energy alternatives or working to create low power consumption devices/ai -> 10 year plan, i hoep to graduate in 3 years so that i can start gaining hands on experience asap -> work in a public company  for a  few years -> maybe pursuing higher education -> this position will help me gain real world exprience
+What are the biggest challenges facing the energy industry in the next 5 years?
+Power consumption from AI outcompeting households (build up infrastructure that is able to meet the demand of all the corporate companies while still supporting communities)
+Have you ever experienced a problem while working in a group and how did you overcome the problem?
+Elec group project
+Name a time where you had to deal with someone who responded negatively and how did you handle that?
+
+
+Something you have taught yourself.
+Robotic arm
+Tell me something you know about the National Grid

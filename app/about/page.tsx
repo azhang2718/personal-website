@@ -7,7 +7,7 @@ export default function AboutPage() {
   return (
     <div className="px-6 md:px-12 py-24 max-w-7xl mx-auto">
 
-      <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-none mb-16">About Me :)</h1>
+      <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-none mb-16 text-center" style={{ fontFamily: "var(--font-gochi-hand)" }}>About Me :)</h1>
       <div className="grid md:grid-cols-2 gap-12 md:gap-24">
         <SkyCutout src="/sky/sky1.jpg" alt="Sky" className="aspect-[3/4] w-full" />
         <div className="flex flex-col justify-center gap-8">
