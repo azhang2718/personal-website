@@ -6,6 +6,8 @@ import { Providers } from "@/components/providers"
 import { Nav } from "@/components/nav"
 import { Footer } from "@/components/footer"
 import { site } from "@/content/site"
+import { SpeedInsights } from "@vercel/speed-insights/next"
+import { Analytics } from "@vercel/analytics/next"
 
 // Fredoka — rounded, friendly. Used for all body text, headings, project details, etc.
 const fredoka = Fredoka({
@@ -39,6 +41,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main className="pt-14">{children}</main>
           <Footer />
         </Providers>
+        <SpeedInsights />
+        <Analytics />
       </body>
     </html>
   )

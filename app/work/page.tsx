@@ -37,7 +37,7 @@ export default function WorkPage() {
       <div className="hidden md:flex justify-center">
         <div
           className="grid"
-          style={{ gridTemplateColumns: `${TREE_WIDTH}px 480px` }}
+          style={{ gridTemplateColumns: `${TREE_WIDTH}px 480px 1fr` }}
         >
         {/* ── Tree column ── */}
         <div
@@ -84,6 +84,19 @@ export default function WorkPage() {
         {/* ── Timeline column ── */}
         <div style={{ paddingTop: 44 }}>
           <DualTimeline entries={experiences} />
+        </div>
+
+        {/* ── Legend column ── */}
+        <div className="flex flex-col gap-2 pl-8" style={{ paddingTop: 44 }}>
+          <div className="flex items-center gap-2">
+            <div className="w-4 h-4 rounded-sm flex-shrink-0" style={{ background: "#5C3310", opacity: 0.7 }} />
+            <span className="font-sans text-sm tracking-wide opacity-60">Work &amp; Research</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <div className="w-4 h-4 rounded-sm flex-shrink-0" style={{ background: "#1E4A10", opacity: 0.7 }} />
+            <span className="font-sans text-sm tracking-wide opacity-60">Leadership</span>
+          </div>
+          <span className="font-sans text-sm opacity-40 mt-1">Hover over to preview</span>
         </div>
         </div>
       </div>
