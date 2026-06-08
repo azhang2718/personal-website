@@ -185,6 +185,24 @@ export function DualTimeline({ entries }: { entries: Experience[] }) {
     <div>
       <SchematicTexture />
 
+      {/* Color key + hint — shown above the timeline entries */}
+      <div
+        className="flex flex-col gap-2 mb-6"
+        style={{ paddingLeft: SPINE_LEFT + CARD_INSET }}
+      >
+        <div className="flex items-center gap-2">
+          <div className="w-4 h-4 rounded-sm" style={{ background: WORK_COLOR, opacity: 0.7 }} />
+          <span className="font-sans text-sm tracking-wide opacity-60">Work &amp; Research</span>
+        </div>
+        <div className="flex items-center gap-2">
+          <div className="w-4 h-4 rounded-sm" style={{ background: LEAD_COLOR, opacity: 0.7 }} />
+          <span className="font-sans text-sm tracking-wide opacity-60">Leadership</span>
+        </div>
+        <span className="font-sans text-sm opacity-40 mt-1">
+          Hover over to preview
+        </span>
+      </div>
+
       {/* Canvas */}
       <motion.div className="relative"
         animate={{ height: totalHeight }}
@@ -234,23 +252,6 @@ export function DualTimeline({ entries }: { entries: Experience[] }) {
         })}
       </motion.div>
 
-      {/* Color key + hint — shown below the timeline entries */}
-      <div
-        className="flex flex-col gap-1.5 mt-10"
-        style={{ paddingLeft: SPINE_LEFT + CARD_INSET }}
-      >
-        <div className="flex items-center gap-2">
-          <div className="w-3 h-3 rounded-sm" style={{ background: WORK_COLOR, opacity: 0.7 }} />
-          <span className="font-sans text-xs tracking-wide opacity-50">Work &amp; Research</span>
-        </div>
-        <div className="flex items-center gap-2">
-          <div className="w-3 h-3 rounded-sm" style={{ background: LEAD_COLOR, opacity: 0.7 }} />
-          <span className="font-sans text-xs tracking-wide opacity-50">Leadership</span>
-        </div>
-        <span className="font-sans text-xs opacity-30 mt-2">
-          Hover over to preview
-        </span>
-      </div>
     </div>
   )
 }
