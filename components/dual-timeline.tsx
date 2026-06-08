@@ -1,8 +1,9 @@
 "use client"
 
-import { useState, useMemo } from "react"
+import { useState, useMemo, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import Image from "next/image"
+import { Pin } from "lucide-react"
 import { SchematicTexture } from "./schematic-texture"
 import type { Experience } from "@/content/experience"
 
@@ -24,10 +25,12 @@ function monthsBetween(a: Date, b: Date): number {
   return (b.getFullYear() - a.getFullYear()) * 12 + (b.getMonth() - a.getMonth())
 }
 function estimateExpandedExtra(e: Experience): number {
-  // text-sm (14px) leading-relaxed in ~384px text width ≈ 55 chars/line.
-  // Longest bullets (~170 chars) wrap to ~3-4 lines ≈ 70px; avg ~58px per bullet.
-  // space-y-1.5 (6px) between items + mt-2 (8px) top gap + 10px bottom padding.
-  return 18 + e.bullets.length * 60
+  // 14px text, leading-relaxed (~1.625), ~44 chars/line in the card width.
+  // Each bullet averages ~2 lines = ~46px, plus 6px gap. Add 20px top/bottom margin.
+  const charsPerLine = 44
+  const lineH = 23
+  const bulletHeights = e.bullets.map(b => Math.ceil(b.length / charsPerLine) * lineH + 6)
+  return 14 + bulletHeights.reduce((a, b) => a + b, 0)
 }
 
 // ─── Bar geometry ─────────────────────────────────────────────────────────────
@@ -113,23 +116,27 @@ function LogoSlot({ logo, alt }: { logo?: string; alt: string }) {
 }
 
 // ─── Card ─────────────────────────────────────────────────────────────────────
-function Card({ entry, isExpanded, onEnter, onLeave }: {
-  entry: Experience; isExpanded: boolean
-  onEnter: () => void; onLeave: () => void
+function Card({ entry, isExpanded, isPinned, onEnter, onLeave, onPin }: {
+  entry: Experience; isExpanded: boolean; isPinned: boolean
+  onEnter: () => void; onLeave: () => void; onPin: () => void
 }) {
   return (
     <div
       tabIndex={0}
       onMouseEnter={onEnter} onMouseLeave={onLeave}
       onFocus={onEnter} onBlur={onLeave}
-      className="outline-none cursor-default select-none focus-visible:ring-1 focus-visible:ring-[var(--sky)] focus-visible:ring-offset-1 rounded-sm"
+      onClick={onPin}
+      className="outline-none cursor-pointer select-none focus-visible:ring-1 focus-visible:ring-[var(--sky)] focus-visible:ring-offset-1 rounded-sm"
     >
       <div className="flex items-start gap-3">
         <LogoSlot logo={entry.logo} alt={entry.org} />
         <div className="flex-1 min-w-0">
-          <p className="font-mono text-[11px] tracking-widest uppercase opacity-40 leading-none mb-0.5">
-            {entry.displayDate}
-          </p>
+          <div className="flex items-center justify-between gap-2">
+            <p className="font-mono text-[11px] tracking-widest uppercase opacity-40 leading-none mb-0.5">
+              {entry.displayDate}
+            </p>
+            {isPinned && <Pin size={13} className="opacity-50 flex-shrink-0 -mt-0.5" />}
+          </div>
           <h3 className="text-base font-bold tracking-tight leading-snug">{entry.role}</h3>
           <p className="font-mono text-[11px] opacity-50 leading-snug mt-0.5">{entry.org}</p>
           <AnimatePresence initial={false}>
@@ -142,8 +149,9 @@ function Card({ entry, isExpanded, onEnter, onLeave }: {
               >
                 <ul className="mt-2 space-y-1.5">
                   {entry.bullets.map((b, i) => (
-                    <li key={i} className="text-sm opacity-60 leading-relaxed border-l border-[var(--hairline)] pl-3">
-                      {b}
+                    <li key={i} className="text-sm opacity-60 leading-relaxed border-l border-[var(--hairline)] pl-3 flex gap-2">
+                      <span className="mt-0.5 flex-shrink-0 opacity-60 text-base">•</span>
+                      <span>{b}</span>
                     </li>
                   ))}
                 </ul>
@@ -157,12 +165,17 @@ function Card({ entry, isExpanded, onEnter, onLeave }: {
 }
 
 // ─── DualTimeline ─────────────────────────────────────────────────────────────
-export function DualTimeline({ entries }: { entries: Experience[] }) {
+export function DualTimeline({ entries, onHeightChange }: { entries: Experience[]; onHeightChange?: (h: number) => void }) {
   const [hovered, setHovered] = useState<string | null>(null)
+  const [pinned, setPinned]   = useState<Set<string>>(new Set())
 
   const expandedSet = useMemo(
-    () => (hovered ? new Set([hovered]) : new Set<string>()),
-    [hovered]
+    () => {
+      const ids = new Set<string>(pinned)
+      if (hovered) ids.add(hovered)
+      return ids
+    },
+    [hovered, pinned]
   )
 
   const { adjustedTops, barSlots, barOffsets, totalHeight } = useMemo(() => {
@@ -180,6 +193,8 @@ export function DualTimeline({ entries }: { entries: Experience[] }) {
 
     return { adjustedTops: adjTops, barSlots, barOffsets, totalHeight }
   }, [entries, expandedSet])
+
+  useEffect(() => { onHeightChange?.(totalHeight) }, [totalHeight, onHeightChange])
 
   return (
     <div>
@@ -209,12 +224,13 @@ export function DualTimeline({ entries }: { entries: Experience[] }) {
           return (
             <div key={e.id}>
               <motion.div
-                className="absolute rounded-sm cursor-default"
+                className="absolute rounded-sm cursor-pointer"
                 style={{ left: SPINE_LEFT + barOffset, background: barColor }}
                 animate={{ top: barTop, height: barHeight, width: barW, opacity: active ? 0.72 : 0.28 }}
                 transition={{ duration: 0.18, ease: "easeOut" }}
                 onMouseEnter={() => setHovered(e.id)}
                 onMouseLeave={() => setHovered(h => h === e.id ? null : h)}
+                onClick={() => setPinned(p => { const n = new Set(p); n.has(e.id) ? n.delete(e.id) : n.add(e.id); return n })}
               />
 
               <motion.div
@@ -224,9 +240,10 @@ export function DualTimeline({ entries }: { entries: Experience[] }) {
                 transition={{ duration: 0.22, ease: [0.4, 0, 0.2, 1] }}
               >
                 <Card
-                  entry={e} isExpanded={expandedSet.has(e.id)}
+                  entry={e} isExpanded={expandedSet.has(e.id)} isPinned={pinned.has(e.id)}
                   onEnter={() => setHovered(e.id)}
                   onLeave={() => setHovered(h => h === e.id ? null : h)}
+                  onPin={() => setPinned(p => { const n = new Set(p); n.has(e.id) ? n.delete(e.id) : n.add(e.id); return n })}
                 />
               </motion.div>
             </div>
