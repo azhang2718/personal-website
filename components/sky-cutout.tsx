@@ -1,5 +1,5 @@
 "use client"
-import { useRef } from "react"
+import { useRef, useState } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 
 interface SkyCutoutProps {
@@ -13,6 +13,7 @@ export function SkyCutout({ src, alt = "Sky", className = "", parallax = true }:
   const ref = useRef<HTMLDivElement>(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] })
   const y = useTransform(scrollYProgress, [0, 1], [-15, 15])
+  const [imgFailed, setImgFailed] = useState(false)
 
   return (
     <div ref={ref} className={`relative overflow-hidden ${className}`}>
@@ -20,21 +21,22 @@ export function SkyCutout({ src, alt = "Sky", className = "", parallax = true }:
         style={{ y: parallax ? y : 0 }}
         className="absolute inset-[-20px]"
       >
-        {src ? (
+        {src && !imgFailed ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={src}
             alt={alt}
             className="w-full h-full object-cover"
-            onError={(e) => { (e.target as HTMLImageElement).style.display = "none" }}
+            onError={() => setImgFailed(true)}
           />
-        ) : null}
-        {/* Fallback gradient sky */}
-        <div
-          className="absolute inset-0"
-          style={{ background: "linear-gradient(180deg, #87CEEB 0%, #B8D4E8 40%, #D4E8F0 70%, #E8F4F8 100%)" }}
-          aria-hidden
-        />
+        ) : (
+          // Fallback gradient sky
+          <div
+            className="absolute inset-0"
+            style={{ background: "linear-gradient(180deg, #87CEEB 0%, #B8D4E8 40%, #D4E8F0 70%, #E8F4F8 100%)" }}
+            aria-hidden
+          />
+        )}
       </motion.div>
     </div>
   )

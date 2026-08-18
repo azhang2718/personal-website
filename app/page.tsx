@@ -118,12 +118,12 @@ export default function Home() {
             style={{ opacity: aboutOpacity, y: aboutY }}
             className="absolute inset-0 z-20 flex flex-col justify-center px-8 md:px-16 pointer-events-none"
           >
-            <div className="max-w-[48ch] space-y-5">
+            <div className="max-w-[68ch] space-y-5">
               <p className="text-[clamp(1.6rem,3.5vw,2.8rem)] font-bold leading-[1.1] tracking-[-0.02em] text-white drop-shadow-sm" style={{ fontFamily: "var(--font-gochi-hand)" }}>
-                I'm Anthony, Rice student studying ECE.
+                Hi! I'm Anthony, a student at Rice University studying Electrical & Computer Engineering.
               </p>
               <p className="text-[clamp(1.4rem,2.8vw,2.2rem)] font-bold leading-[1.1] tracking-[-0.02em] text-white/50 drop-shadow-sm" style={{ fontFamily: "var(--font-gochi-hand)" }}>
-                I design, code, and engineer things that work.
+                I'm interested in how microelectronics, embedded systems, robotics can be used to enhance and improve people's lives.
               </p>
             </div>
           </motion.div>
@@ -145,21 +145,21 @@ export default function Home() {
       >
         <div className="max-w-4xl space-y-12 mx-auto text-center">
           <p className="text-3xl md:text-4xl font-bold leading-snug opacity-40" style={{ fontFamily: "var(--font-gochi-hand)" }}>
-            aside from studying circuits and writing code at 2am, i also:
+            aside from exploding circuits and debugging code at 2am, i also:
           </p>
           <div className="grid md:grid-cols-3 gap-8">
             <p className="text-xl md:text-2xl font-bold leading-snug opacity-70">
-              researched at Rice&apos;s SIML lab, MD Anderson &amp; Texas Heart Institute
+              led Rice&apos;s largest cultural organization, CSA, as President
             </p>
             <p className="text-xl md:text-2xl font-bold leading-snug opacity-50">
-              led Rice&apos;s largest cultural org as CSA President
+              teach kids with disabilities to ice skate through Adaptive Skate
             </p>
             <p className="text-xl md:text-2xl font-bold leading-snug opacity-40">
-              directed outreach for Adaptive Skate Houston
+              ran a half marathon, and am preparing to run a full!
             </p>
           </div>
           <p className="text-3xl md:text-4xl font-bold leading-snug opacity-40" style={{ fontFamily: "var(--font-gochi-hand)" }}>
-            i build things because i love the intersection of hardware, software, and people.
+            in everything i do, i'm always looking to learn and experience new things!
           </p>
         </div>
       </motion.section>

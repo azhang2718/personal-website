@@ -36,7 +36,7 @@ export default function WorkPage() {
 
       {/* Grid centered within the full max-w-5xl width (no lateral padding here)
           so justify-center has real space to work with. */}
-      <div className="hidden md:flex justify-center relative">
+      <div className="hidden md:block relative mx-auto" style={{ width: "fit-content" }}>
         <div
           className="grid"
           style={{ gridTemplateColumns: `${TREE_WIDTH}px 480px` }}
